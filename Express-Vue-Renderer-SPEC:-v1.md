@@ -1,4 +1,4 @@
-# SPEC: Draft
+# Draft v1
 
 ## Top level
 The library will take 3 params, and return a promise.
